@@ -7,13 +7,14 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**2 solved**  ·  Easy: 1  ·  Medium: 1
+**3 solved**  ·  Easy: 1  ·  Medium: 2
 
-**Languages:** Python (2)
+**Languages:** Python (3)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [Python](easy/0001-two-sum.py) |
+| 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | [Python](medium/0031-next-permutation.py) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | [Python](medium/0075-sort-colors.py) |
 <!-- STATS:END -->
 
