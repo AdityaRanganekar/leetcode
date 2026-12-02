@@ -7,13 +7,14 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**1 solved**  ·  Easy: 1
+**2 solved**  ·  Easy: 1  ·  Medium: 1
 
-**Languages:** Python (1)
+**Languages:** Python (2)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [Python](easy/0001-two-sum.py) |
+| 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | [Python](medium/0075-sort-colors.py) |
 <!-- STATS:END -->
 
 ## How this repo is organized
