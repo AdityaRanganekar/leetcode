@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**5 solved**  ·  Easy: 1  ·  Medium: 3  ·  Hard: 1
+**6 solved**  ·  Easy: 2  ·  Medium: 3  ·  Hard: 1
 
-**Languages:** Python (5)
+**Languages:** Python (5), SQL (1)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -18,6 +18,7 @@ problem-solving patterns.
 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | [Python](medium/0031-next-permutation.py) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | [Python](hard/0042-trapping-rain-water.py) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | [Python](medium/0075-sort-colors.py) |
+| 197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | [SQL](easy/0197-rising-temperature.sql) |
 <!-- STATS:END -->
 
 ## How this repo is organized
