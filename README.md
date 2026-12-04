@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**12 solved**  ·  Easy: 3  ·  Medium: 7  ·  Hard: 2
+**13 solved**  ·  Easy: 3  ·  Medium: 8  ·  Hard: 2
 
-**Languages:** Python (9), SQL (3)
+**Languages:** Python (9), SQL (4)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -25,6 +25,7 @@ problem-solving patterns.
 | 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | [Python](medium/0904-fruit-into-baskets.py) |
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | [Python](medium/1004-max-consecutive-ones-iii.py) |
 | 1661 | [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | Easy | [SQL](easy/1661-average-time-of-process-per-machine.sql) |
+| 1934 | [Confirmation Rate](https://leetcode.com/problems/confirmation-rate/) | Medium | [SQL](medium/1934-confirmation-rate.sql) |
 <!-- STATS:END -->
 
 ## How this repo is organized
