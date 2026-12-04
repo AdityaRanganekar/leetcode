@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**8 solved**  ·  Easy: 2  ·  Medium: 5  ·  Hard: 1
+**9 solved**  ·  Easy: 2  ·  Medium: 6  ·  Hard: 1
 
-**Languages:** Python (6), SQL (2)
+**Languages:** Python (7), SQL (2)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -21,6 +21,7 @@ problem-solving patterns.
 | 197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | [SQL](easy/0197-rising-temperature.sql) |
 | 570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | Medium | [SQL](medium/0570-managers-with-at-least-5-direct-reports.sql) |
 | 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | [Python](medium/0904-fruit-into-baskets.py) |
+| 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | [Python](medium/1004-max-consecutive-ones-iii.py) |
 <!-- STATS:END -->
 
 ## How this repo is organized
