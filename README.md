@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**10 solved**  ·  Easy: 2  ·  Medium: 7  ·  Hard: 1
+**11 solved**  ·  Easy: 2  ·  Medium: 7  ·  Hard: 2
 
-**Languages:** Python (8), SQL (2)
+**Languages:** Python (9), SQL (2)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -19,6 +19,7 @@ problem-solving patterns.
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | [Python](hard/0042-trapping-rain-water.py) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | [Python](medium/0075-sort-colors.py) |
 | 197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | [SQL](easy/0197-rising-temperature.sql) |
+| 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | [Python](hard/0239-sliding-window-maximum.py) |
 | 570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | Medium | [SQL](medium/0570-managers-with-at-least-5-direct-reports.sql) |
 | 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Medium | [Python](medium/0713-subarray-product-less-than-k.py) |
 | 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | [Python](medium/0904-fruit-into-baskets.py) |
