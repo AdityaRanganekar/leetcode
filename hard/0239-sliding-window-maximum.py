@@ -1,7 +1,7 @@
 # 239. Sliding Window Maximum
 # Difficulty: Hard
 # https://leetcode.com/problems/sliding-window-maximum/
-# Runtime: 270 ms | Memory: 27.6 MB
+# Runtime: 261 ms | Memory: 27.6 MB
 
 from collections import deque
 
