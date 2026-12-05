@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**14 solved**  ·  Easy: 4  ·  Medium: 8  ·  Hard: 2
+**15 solved**  ·  Easy: 4  ·  Medium: 9  ·  Hard: 2
 
-**Languages:** Python (10), SQL (4)
+**Languages:** Python (11), SQL (4)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -20,6 +20,7 @@ problem-solving patterns.
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | [Python](medium/0075-sort-colors.py) |
 | 197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | [SQL](easy/0197-rising-temperature.sql) |
 | 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | [Python](hard/0239-sliding-window-maximum.py) |
+| 525 | [Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | [Python](medium/0525-contiguous-array.py) |
 | 570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | Medium | [SQL](medium/0570-managers-with-at-least-5-direct-reports.sql) |
 | 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Medium | [Python](medium/0713-subarray-product-less-than-k.py) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [Python](easy/0724-find-pivot-index.py) |
