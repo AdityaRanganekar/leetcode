@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**13 solved**  ·  Easy: 3  ·  Medium: 8  ·  Hard: 2
+**14 solved**  ·  Easy: 4  ·  Medium: 8  ·  Hard: 2
 
-**Languages:** Python (9), SQL (4)
+**Languages:** Python (10), SQL (4)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -22,6 +22,7 @@ problem-solving patterns.
 | 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | [Python](hard/0239-sliding-window-maximum.py) |
 | 570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | Medium | [SQL](medium/0570-managers-with-at-least-5-direct-reports.sql) |
 | 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Medium | [Python](medium/0713-subarray-product-less-than-k.py) |
+| 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [Python](easy/0724-find-pivot-index.py) |
 | 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | [Python](medium/0904-fruit-into-baskets.py) |
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | [Python](medium/1004-max-consecutive-ones-iii.py) |
 | 1661 | [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | Easy | [SQL](easy/1661-average-time-of-process-per-machine.sql) |
