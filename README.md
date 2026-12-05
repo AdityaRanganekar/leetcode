@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**15 solved**  ·  Easy: 4  ·  Medium: 9  ·  Hard: 2
+**16 solved**  ·  Easy: 4  ·  Medium: 10  ·  Hard: 2
 
-**Languages:** Python (11), SQL (4)
+**Languages:** Python (12), SQL (4)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -25,6 +25,7 @@ problem-solving patterns.
 | 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Medium | [Python](medium/0713-subarray-product-less-than-k.py) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [Python](easy/0724-find-pivot-index.py) |
 | 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | [Python](medium/0904-fruit-into-baskets.py) |
+| 974 | [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | [Python](medium/0974-subarray-sums-divisible-by-k.py) |
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | [Python](medium/1004-max-consecutive-ones-iii.py) |
 | 1661 | [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | Easy | [SQL](easy/1661-average-time-of-process-per-machine.sql) |
 | 1934 | [Confirmation Rate](https://leetcode.com/problems/confirmation-rate/) | Medium | [SQL](medium/1934-confirmation-rate.sql) |
