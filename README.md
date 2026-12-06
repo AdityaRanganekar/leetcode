@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**16 solved**  ·  Easy: 4  ·  Medium: 10  ·  Hard: 2
+**17 solved**  ·  Easy: 4  ·  Medium: 11  ·  Hard: 2
 
-**Languages:** Python (12), SQL (4)
+**Languages:** Python (12), SQL (5)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -27,6 +27,7 @@ problem-solving patterns.
 | 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | [Python](medium/0904-fruit-into-baskets.py) |
 | 974 | [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | [Python](medium/0974-subarray-sums-divisible-by-k.py) |
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | [Python](medium/1004-max-consecutive-ones-iii.py) |
+| 1193 | [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/) | Medium | [SQL](medium/1193-monthly-transactions-i.sql) |
 | 1661 | [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | Easy | [SQL](easy/1661-average-time-of-process-per-machine.sql) |
 | 1934 | [Confirmation Rate](https://leetcode.com/problems/confirmation-rate/) | Medium | [SQL](medium/1934-confirmation-rate.sql) |
 <!-- STATS:END -->
