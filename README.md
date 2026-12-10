@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**25 solved**  ·  Easy: 5  ·  Medium: 18  ·  Hard: 2
+**26 solved**  ·  Easy: 5  ·  Medium: 19  ·  Hard: 2
 
-**Languages:** Python (17), SQL (8)
+**Languages:** Python (18), SQL (8)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -25,6 +25,7 @@ problem-solving patterns.
 | 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | [Python](hard/0239-sliding-window-maximum.py) |
 | 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Medium | [Python](medium/0435-non-overlapping-intervals.py) |
 | 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | [Python](medium/0452-minimum-number-of-arrows-to-burst-balloons.py) |
+| 523 | [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) | Medium | [Python](medium/0523-continuous-subarray-sum.py) |
 | 525 | [Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | [Python](medium/0525-contiguous-array.py) |
 | 550 | [Game Play Analysis IV](https://leetcode.com/problems/game-play-analysis-iv/) | Medium | [SQL](medium/0550-game-play-analysis-iv.sql) |
 | 570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | Medium | [SQL](medium/0570-managers-with-at-least-5-direct-reports.sql) |
