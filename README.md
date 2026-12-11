@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**26 solved**  ·  Easy: 5  ·  Medium: 19  ·  Hard: 2
+**27 solved**  ·  Easy: 5  ·  Medium: 20  ·  Hard: 2
 
-**Languages:** Python (18), SQL (8)
+**Languages:** Python (18), SQL (9)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -35,6 +35,7 @@ problem-solving patterns.
 | 974 | [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | [Python](medium/0974-subarray-sums-divisible-by-k.py) |
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | [Python](medium/1004-max-consecutive-ones-iii.py) |
 | 1045 | [Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products/) | Medium | [SQL](medium/1045-customers-who-bought-all-products.sql) |
+| 1070 | [Product Sales Analysis III](https://leetcode.com/problems/product-sales-analysis-iii/) | Medium | [SQL](medium/1070-product-sales-analysis-iii.sql) |
 | 1193 | [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/) | Medium | [SQL](medium/1193-monthly-transactions-i.sql) |
 | 1661 | [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | Easy | [SQL](easy/1661-average-time-of-process-per-machine.sql) |
 | 1731 | [The Number of Employees Which Report to Each Employee](https://leetcode.com/problems/the-number-of-employees-which-report-to-each-employee/) | Easy | [SQL](easy/1731-the-number-of-employees-which-report-to-each-employee.sql) |
