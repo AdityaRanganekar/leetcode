@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**28 solved**  ·  Easy: 5  ·  Medium: 21  ·  Hard: 2
+**29 solved**  ·  Easy: 5  ·  Medium: 22  ·  Hard: 2
 
-**Languages:** Python (19), SQL (9)
+**Languages:** Python (20), SQL (9)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -24,6 +24,7 @@ problem-solving patterns.
 | 162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | [Python](medium/0162-find-peak-element.py) |
 | 197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | [SQL](easy/0197-rising-temperature.sql) |
 | 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | [Python](hard/0239-sliding-window-maximum.py) |
+| 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) | Medium | [Python](medium/0240-search-a-2d-matrix-ii.py) |
 | 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Medium | [Python](medium/0435-non-overlapping-intervals.py) |
 | 452 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | [Python](medium/0452-minimum-number-of-arrows-to-burst-balloons.py) |
 | 523 | [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) | Medium | [Python](medium/0523-continuous-subarray-sum.py) |
