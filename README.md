@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**29 solved**  ·  Easy: 5  ·  Medium: 22  ·  Hard: 2
+**30 solved**  ·  Easy: 5  ·  Medium: 23  ·  Hard: 2
 
-**Languages:** Python (20), SQL (9)
+**Languages:** Python (21), SQL (9)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -36,6 +36,7 @@ problem-solving patterns.
 | 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | [Python](medium/0904-fruit-into-baskets.py) |
 | 974 | [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | [Python](medium/0974-subarray-sums-divisible-by-k.py) |
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | [Python](medium/1004-max-consecutive-ones-iii.py) |
+| 1011 | [Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | Medium | [Python](medium/1011-capacity-to-ship-packages-within-d-days.py) |
 | 1045 | [Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products/) | Medium | [SQL](medium/1045-customers-who-bought-all-products.sql) |
 | 1070 | [Product Sales Analysis III](https://leetcode.com/problems/product-sales-analysis-iii/) | Medium | [SQL](medium/1070-product-sales-analysis-iii.sql) |
 | 1193 | [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/) | Medium | [SQL](medium/1193-monthly-transactions-i.sql) |
