@@ -1,7 +1,7 @@
 # 162. Find Peak Element
 # Difficulty: Medium
 # https://leetcode.com/problems/find-peak-element/
-# Runtime: 1 ms | Memory: 12.4 MB
+# Runtime: 0 ms | Memory: 12.3 MB
 
 class Solution(object):
     def findPeakElement(self, nums):
