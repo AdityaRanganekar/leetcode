@@ -1,7 +1,7 @@
 # 1011. Capacity To Ship Packages Within D Days
 # Difficulty: Medium
 # https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/
-# Runtime: 226 ms | Memory: 15.3 MB
+# Runtime: 218 ms | Memory: 15.1 MB
 
 class Solution:
     def shipWithinDays(self, weights, days) :
