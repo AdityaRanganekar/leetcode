@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**32 solved**  ·  Easy: 5  ·  Medium: 24  ·  Hard: 3
+**33 solved**  ·  Easy: 5  ·  Medium: 25  ·  Hard: 3
 
-**Languages:** Python (22), SQL (10)
+**Languages:** Python (23), SQL (10)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -35,6 +35,7 @@ problem-solving patterns.
 | 608 | [Tree Node](https://leetcode.com/problems/tree-node/) | Medium | [SQL](medium/0608-tree-node.sql) |
 | 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Medium | [Python](medium/0713-subarray-product-less-than-k.py) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [Python](easy/0724-find-pivot-index.py) |
+| 735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Medium | [Python](medium/0735-asteroid-collision.py) |
 | 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | [Python](medium/0904-fruit-into-baskets.py) |
 | 974 | [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | [Python](medium/0974-subarray-sums-divisible-by-k.py) |
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | [Python](medium/1004-max-consecutive-ones-iii.py) |
