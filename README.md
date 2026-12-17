@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**31 solved**  ·  Easy: 5  ·  Medium: 23  ·  Hard: 3
+**32 solved**  ·  Easy: 5  ·  Medium: 24  ·  Hard: 3
 
-**Languages:** Python (22), SQL (9)
+**Languages:** Python (22), SQL (10)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -32,6 +32,7 @@ problem-solving patterns.
 | 525 | [Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | [Python](medium/0525-contiguous-array.py) |
 | 550 | [Game Play Analysis IV](https://leetcode.com/problems/game-play-analysis-iv/) | Medium | [SQL](medium/0550-game-play-analysis-iv.sql) |
 | 570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | Medium | [SQL](medium/0570-managers-with-at-least-5-direct-reports.sql) |
+| 608 | [Tree Node](https://leetcode.com/problems/tree-node/) | Medium | [SQL](medium/0608-tree-node.sql) |
 | 713 | [Subarray Product Less Than K](https://leetcode.com/problems/subarray-product-less-than-k/) | Medium | [Python](medium/0713-subarray-product-less-than-k.py) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [Python](easy/0724-find-pivot-index.py) |
 | 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | [Python](medium/0904-fruit-into-baskets.py) |
