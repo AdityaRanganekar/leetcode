@@ -7,20 +7,22 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**33 solved**  ·  Easy: 5  ·  Medium: 25  ·  Hard: 3
+**35 solved**  ·  Easy: 5  ·  Medium: 27  ·  Hard: 3
 
-**Languages:** Python (23), SQL (10)
+**Languages:** Python (25), SQL (10)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [Python](easy/0001-two-sum.py) |
 | 18 | [4Sum](https://leetcode.com/problems/4sum/) | Medium | [Python](medium/0018-4sum.py) |
+| 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | [Python](medium/0019-remove-nth-node-from-end-of-list.py) |
 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | [Python](medium/0031-next-permutation.py) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | [Python](hard/0042-trapping-rain-water.py) |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | [Python](medium/0048-rotate-image.py) |
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | [Python](medium/0057-insert-interval.py) |
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | [Python](medium/0073-set-matrix-zeroes.py) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | [Python](medium/0075-sort-colors.py) |
+| 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Medium | [Python](medium/0143-reorder-list.py) |
 | 162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | [Python](medium/0162-find-peak-element.py) |
 | 197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | [SQL](easy/0197-rising-temperature.sql) |
 | 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | [Python](hard/0239-sliding-window-maximum.py) |
