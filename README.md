@@ -7,15 +7,16 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**36 solved**  ·  Easy: 5  ·  Medium: 28  ·  Hard: 3
+**38 solved**  ·  Easy: 5  ·  Medium: 29  ·  Hard: 4
 
-**Languages:** Python (26), SQL (10)
+**Languages:** Python (27), SQL (11)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [Python](easy/0001-two-sum.py) |
 | 18 | [4Sum](https://leetcode.com/problems/4sum/) | Medium | [Python](medium/0018-4sum.py) |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | [Python](medium/0019-remove-nth-node-from-end-of-list.py) |
+| 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | [Python](hard/0023-merge-k-sorted-lists.py) |
 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | [Python](medium/0031-next-permutation.py) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | [Python](hard/0042-trapping-rain-water.py) |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | [Python](medium/0048-rotate-image.py) |
@@ -46,6 +47,7 @@ problem-solving patterns.
 | 1045 | [Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products/) | Medium | [SQL](medium/1045-customers-who-bought-all-products.sql) |
 | 1070 | [Product Sales Analysis III](https://leetcode.com/problems/product-sales-analysis-iii/) | Medium | [SQL](medium/1070-product-sales-analysis-iii.sql) |
 | 1193 | [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/) | Medium | [SQL](medium/1193-monthly-transactions-i.sql) |
+| 1321 | [Restaurant Growth](https://leetcode.com/problems/restaurant-growth/) | Medium | [SQL](medium/1321-restaurant-growth.sql) |
 | 1661 | [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | Easy | [SQL](easy/1661-average-time-of-process-per-machine.sql) |
 | 1731 | [The Number of Employees Which Report to Each Employee](https://leetcode.com/problems/the-number-of-employees-which-report-to-each-employee/) | Easy | [SQL](easy/1731-the-number-of-employees-which-report-to-each-employee.sql) |
 | 1934 | [Confirmation Rate](https://leetcode.com/problems/confirmation-rate/) | Medium | [SQL](medium/1934-confirmation-rate.sql) |
