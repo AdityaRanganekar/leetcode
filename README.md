@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**40 solved**  ·  Easy: 5  ·  Medium: 31  ·  Hard: 4
+**41 solved**  ·  Easy: 5  ·  Medium: 32  ·  Hard: 4
 
-**Languages:** Python (28), SQL (12)
+**Languages:** Python (29), SQL (12)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -27,6 +27,7 @@ problem-solving patterns.
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Medium | [Python](medium/0143-reorder-list.py) |
 | 162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | [Python](medium/0162-find-peak-element.py) |
 | 197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | [SQL](easy/0197-rising-temperature.sql) |
+| 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | [Python](medium/0215-kth-largest-element-in-an-array.py) |
 | 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | [Python](hard/0239-sliding-window-maximum.py) |
 | 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) | Medium | [Python](medium/0240-search-a-2d-matrix-ii.py) |
 | 410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | Hard | [Python](hard/0410-split-array-largest-sum.py) |
