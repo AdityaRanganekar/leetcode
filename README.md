@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**35 solved**  ·  Easy: 5  ·  Medium: 27  ·  Hard: 3
+**36 solved**  ·  Easy: 5  ·  Medium: 28  ·  Hard: 3
 
-**Languages:** Python (25), SQL (10)
+**Languages:** Python (26), SQL (10)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -22,6 +22,7 @@ problem-solving patterns.
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | [Python](medium/0057-insert-interval.py) |
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | [Python](medium/0073-set-matrix-zeroes.py) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | [Python](medium/0075-sort-colors.py) |
+| 138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | [Python](medium/0138-copy-list-with-random-pointer.py) |
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Medium | [Python](medium/0143-reorder-list.py) |
 | 162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | [Python](medium/0162-find-peak-element.py) |
 | 197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | [SQL](easy/0197-rising-temperature.sql) |
