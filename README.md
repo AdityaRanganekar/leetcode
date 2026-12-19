@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**39 solved**  ·  Easy: 5  ·  Medium: 30  ·  Hard: 4
+**40 solved**  ·  Easy: 5  ·  Medium: 31  ·  Hard: 4
 
-**Languages:** Python (27), SQL (12)
+**Languages:** Python (28), SQL (12)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -42,6 +42,7 @@ problem-solving patterns.
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | [Python](easy/0724-find-pivot-index.py) |
 | 735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Medium | [Python](medium/0735-asteroid-collision.py) |
 | 904 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | [Python](medium/0904-fruit-into-baskets.py) |
+| 973 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | [Python](medium/0973-k-closest-points-to-origin.py) |
 | 974 | [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | [Python](medium/0974-subarray-sums-divisible-by-k.py) |
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | [Python](medium/1004-max-consecutive-ones-iii.py) |
 | 1011 | [Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | Medium | [Python](medium/1011-capacity-to-ship-packages-within-d-days.py) |
