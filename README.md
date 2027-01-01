@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**43 solved**  ·  Easy: 7  ·  Medium: 32  ·  Hard: 4
+**44 solved**  ·  Easy: 8  ·  Medium: 32  ·  Hard: 4
 
-**Languages:** Python (29), SQL (14)
+**Languages:** Python (29), SQL (15)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -53,6 +53,7 @@ problem-solving patterns.
 | 1141 | [User Activity for the Past 30 Days I](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/) | Easy | [SQL](easy/1141-user-activity-for-the-past-30-days-i.sql) |
 | 1193 | [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/) | Medium | [SQL](medium/1193-monthly-transactions-i.sql) |
 | 1321 | [Restaurant Growth](https://leetcode.com/problems/restaurant-growth/) | Medium | [SQL](medium/1321-restaurant-growth.sql) |
+| 1527 | [Patients With a Condition](https://leetcode.com/problems/patients-with-a-condition/) | Easy | [SQL](easy/1527-patients-with-a-condition.sql) |
 | 1661 | [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | Easy | [SQL](easy/1661-average-time-of-process-per-machine.sql) |
 | 1731 | [The Number of Employees Which Report to Each Employee](https://leetcode.com/problems/the-number-of-employees-which-report-to-each-employee/) | Easy | [SQL](easy/1731-the-number-of-employees-which-report-to-each-employee.sql) |
 | 1934 | [Confirmation Rate](https://leetcode.com/problems/confirmation-rate/) | Medium | [SQL](medium/1934-confirmation-rate.sql) |
