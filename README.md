@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**42 solved**  ·  Easy: 6  ·  Medium: 32  ·  Hard: 4
+**43 solved**  ·  Easy: 7  ·  Medium: 32  ·  Hard: 4
 
-**Languages:** Python (29), SQL (13)
+**Languages:** Python (29), SQL (14)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -50,6 +50,7 @@ problem-solving patterns.
 | 1011 | [Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | Medium | [Python](medium/1011-capacity-to-ship-packages-within-d-days.py) |
 | 1045 | [Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products/) | Medium | [SQL](medium/1045-customers-who-bought-all-products.sql) |
 | 1070 | [Product Sales Analysis III](https://leetcode.com/problems/product-sales-analysis-iii/) | Medium | [SQL](medium/1070-product-sales-analysis-iii.sql) |
+| 1141 | [User Activity for the Past 30 Days I](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/) | Easy | [SQL](easy/1141-user-activity-for-the-past-30-days-i.sql) |
 | 1193 | [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/) | Medium | [SQL](medium/1193-monthly-transactions-i.sql) |
 | 1321 | [Restaurant Growth](https://leetcode.com/problems/restaurant-growth/) | Medium | [SQL](medium/1321-restaurant-growth.sql) |
 | 1661 | [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | Easy | [SQL](easy/1661-average-time-of-process-per-machine.sql) |
