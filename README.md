@@ -7,9 +7,9 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**41 solved**  ·  Easy: 5  ·  Medium: 32  ·  Hard: 4
+**42 solved**  ·  Easy: 6  ·  Medium: 32  ·  Hard: 4
 
-**Languages:** Python (29), SQL (12)
+**Languages:** Python (29), SQL (13)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
@@ -26,6 +26,7 @@ problem-solving patterns.
 | 138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | [Python](medium/0138-copy-list-with-random-pointer.py) |
 | 143 | [Reorder List](https://leetcode.com/problems/reorder-list/) | Medium | [Python](medium/0143-reorder-list.py) |
 | 162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | [Python](medium/0162-find-peak-element.py) |
+| 196 | [Delete Duplicate Emails](https://leetcode.com/problems/delete-duplicate-emails/) | Easy | [SQL](easy/0196-delete-duplicate-emails.sql) |
 | 197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | [SQL](easy/0197-rising-temperature.sql) |
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | [Python](medium/0215-kth-largest-element-in-an-array.py) |
 | 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | [Python](hard/0239-sliding-window-maximum.py) |
